@@ -1,0 +1,14 @@
+check,value
+item-months in the file,412990
+items,15330
+items with no month of positive dollars (dropped),0
+items active in January 2012 (introduction before the data),1594
+items first sold in 2012 after January (introduction unknown),1551
+new items (first sale in 2013 or later),12185
+new items discontinued (12 silent months after the last sale),8148
+new items still on sale or censored,4037
+item numbers that are not digits,1
+items sold in one month only (new items),2163
+items with a silent month between first and last sale,7938
+"raw lines in the files, 2012-2025",36000732
+lines left after removing repeated whole rows,33257960
